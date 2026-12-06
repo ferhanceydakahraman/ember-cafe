@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Ember Café, see our opening hours or reserve a table.">
+  <title>Ember Café | Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="index.html" class="logo">Ember <span>Café</span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu"><span></span></label>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero page-hero">
+      <div class="container">
+        <h1>Visit or Reserve</h1>
+        <p>We'd love to see you. Drop by, call us or book a table below.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+
+        <div>
+          <h2>Find Us</h2>
+          <ul class="info-list">
+            <li><strong>Address</strong>12 Campus Street, Kadıköy, İstanbul</li>
+            <li><strong>Phone</strong><a href="tel:+902120000000">+90 212 000 00 00</a></li>
+            <li><strong>Email</strong><a href="mailto:hello@embercafe.example">hello@embercafe.example</a></li>
+          </ul>
+
+          <h3>Opening Hours</h3>
+          <table class="hours">
+            <caption class="visually-hidden">Opening hours</caption>
+            <tbody>
+              <tr><th scope="row">Monday – Friday</th><td>07:00 – 22:00</td></tr>
+              <tr><th scope="row">Saturday</th><td>08:00 – 23:00</td></tr>
+              <tr><th scope="row">Sunday</th><td>09:00 – 20:00</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <form class="form" action="#" method="post">
+          <h2>Book a Table</h2>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" required autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required autocomplete="email">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date">Date</label>
+              <input type="date" id="date" name="date" required>
+            </div>
+            <div class="form-group">
+              <label for="guests">Guests</label>
+              <select id="guests" name="guests">
+                <option>1</option>
+                <option selected>2</option>
+                <option>3–4</option>
+                <option>5–8</option>
+                <option>Back room (up to 12)</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Message (optional)</label>
+            <textarea id="message" name="message" rows="4" placeholder="Allergies, special requests..."></textarea>
+          </div>
+          <button type="submit" class="btn">Send Request</button>
+        </form>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Ember Café &middot; Made with HTML &amp; CSS &middot; <a href="contact.html">Find us</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
